@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{F2A71F9B-5D33-465A-A702-920D77279786}") = "EventModeling-EXP-1.Client", "EventModeling-EXP-1\src\EventModeling-EXP-1.Client\EventModeling-EXP-1.Client.fsproj", "{E8D0BA9D-0D49-47C5-A403-3D9C8A01991B}"
+EndProject
+Project("{F2A71F9B-5D33-465A-A702-920D77279786}") = "EventModeling-EXP-1.Server", "EventModeling-EXP-1\src\EventModeling-EXP-1.Server\EventModeling-EXP-1.Server.fsproj", "{9976AFDB-5129-4BAD-8C19-ECA261C35D4A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E8D0BA9D-0D49-47C5-A403-3D9C8A01991B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E8D0BA9D-0D49-47C5-A403-3D9C8A01991B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E8D0BA9D-0D49-47C5-A403-3D9C8A01991B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E8D0BA9D-0D49-47C5-A403-3D9C8A01991B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9976AFDB-5129-4BAD-8C19-ECA261C35D4A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9976AFDB-5129-4BAD-8C19-ECA261C35D4A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9976AFDB-5129-4BAD-8C19-ECA261C35D4A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9976AFDB-5129-4BAD-8C19-ECA261C35D4A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

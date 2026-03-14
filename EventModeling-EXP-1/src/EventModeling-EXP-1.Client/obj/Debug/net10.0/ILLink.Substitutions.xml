@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<linker>
+  <assembly fullname="EventModeling-EXP-1.Client">
+    <resource name="FSharpSignatureData.EventModeling-EXP-1.Client" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedData.EventModeling-EXP-1.Client" action="remove"></resource>
+    <resource name="FSharpSignatureDataB.EventModeling-EXP-1.Client" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedDataB.EventModeling-EXP-1.Client" action="remove"></resource>
+    <resource name="FSharpOptimizationData.EventModeling-EXP-1.Client" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedData.EventModeling-EXP-1.Client" action="remove"></resource>
+    <resource name="FSharpOptimizationDataB.EventModeling-EXP-1.Client" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedDataB.EventModeling-EXP-1.Client" action="remove"></resource>
+    <resource name="FSharpOptimizationInfo.EventModeling-EXP-1.Client" action="remove"></resource>
+    <resource name="FSharpSignatureInfo.EventModeling-EXP-1.Client" action="remove"></resource>
+  </assembly>
+</linker>
